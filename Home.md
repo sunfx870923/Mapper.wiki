@@ -1,3 +1,3 @@
-# MyBatis 通用 Mapper4
+# MyBatis 通用 Mapper41
 
 
